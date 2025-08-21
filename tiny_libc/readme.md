@@ -1,0 +1,1 @@
+Thanks to `musl`! Tiny libc for generating shellcode. Now, only used for amd64.
